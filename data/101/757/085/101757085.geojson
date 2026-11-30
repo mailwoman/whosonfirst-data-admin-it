@@ -31,6 +31,13 @@
     "lbl:longitude":9.266191,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3168414: \"San Donato Milanese\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3168414"
+        }
+    ],
     "mps:latitude":45.415795,
     "mps:longitude":9.266191,
     "mz:hierarchy_label":1,
@@ -246,7 +253,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"12b78e14-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":6535334,
+        "gn:id":3168414,
         "gp:id":15000231,
         "qs_pg:id":1163756,
         "wd:id":"Q42192"
@@ -278,7 +285,7 @@
     "wof:lang":[
         "ita"
     ],
-    "wof:lastmodified":1706239911,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Donato Milanese",
     "wof:parent_id":404468531,
     "wof:placetype":"locality",

@@ -31,6 +31,13 @@
     "lbl:longitude":17.123562,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3169742: \"Putignano\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3169742"
+        }
+    ],
     "mps:latitude":40.850564,
     "mps:longitude":17.123562,
     "mz:hierarchy_label":1,
@@ -237,7 +244,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"12b6df8c-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":3170720,
+        "gn:id":3169742,
         "gp:id":55966869,
         "qs_pg:id":279675,
         "wd:id":"Q51846",
@@ -270,7 +277,7 @@
     "wof:lang":[
         "ita"
     ],
-    "wof:lastmodified":1706239929,
+    "wof:lastmodified":1796066469,
     "wof:name":"Putignano",
     "wof:parent_id":404463245,
     "wof:placetype":"locality",

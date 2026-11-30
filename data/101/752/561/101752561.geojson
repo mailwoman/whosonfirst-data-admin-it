@@ -30,6 +30,13 @@
     "lbl:longitude":14.394168,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3165456: \"Torre del Greco\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3165456"
+        }
+    ],
     "mps:latitude":40.780071,
     "mps:longitude":14.394168,
     "mz:hierarchy_label":1,
@@ -296,7 +303,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"12b9328c-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":3165482,
+        "gn:id":3165456,
         "gp:id":725032,
         "qs_pg:id":324766,
         "wd:id":"Q72719",
@@ -332,7 +339,7 @@
     "wof:lang":[
         "ita"
     ],
-    "wof:lastmodified":1706239910,
+    "wof:lastmodified":1796066469,
     "wof:name":"Torre del Greco",
     "wof:parent_id":404465177,
     "wof:placetype":"locality",

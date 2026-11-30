@@ -16,6 +16,20 @@
     "lbl:longitude":7.652514,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":7.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101752697 name=Capital of the Alps language=eng privateuse=colloquial: \"These are marketing epithets for Turin stored as English names, not names of the place.\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101752697 name=The First Capital of Italy language=eng privateuse=colloquial: \"These are marketing epithets for Turin stored as English names, not names of the place.\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101752697 name=The Regal City language=eng privateuse=colloquial: \"These are marketing epithets for Turin stored as English names, not names of the place.\"",
+            "property":"name:eng_x_colloquial"
+        }
+    ],
     "mps:latitude":45.059405,
     "mps:longitude":7.652514,
     "mz:hierarchy_label":1,
@@ -119,11 +133,6 @@
     ],
     "name:eml_x_preferred":[
         "Tur\u00e9n"
-    ],
-    "name:eng_x_colloquial":[
-        "Capital of the Alps",
-        "The First Capital of Italy",
-        "The Regal City"
     ],
     "name:eng_x_preferred":[
         "Turin"
@@ -576,7 +585,7 @@
     "wof:lang":[
         "ita"
     ],
-    "wof:lastmodified":1690934859,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Turin",
     "wof:parent_id":404457355,

@@ -15,6 +15,13 @@
     "lbl:longitude":12.129114,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3173385: \"3173385\tMira Taglio\tMira Taglio\tMira,mira,\u041c\u0438\u0440\u0430,\u30df\u30fc\u30e9\t45.4346\t12.12942\tP\tPPLA3\tIT\t\t20\tVE\t027023\t\t32881\t\t6\tEurope/Rome\t2015-08-09\"",
+            "property":"name:ceb_x_preferred",
+            "url":"https://www.geonames.org/3173385"
+        }
+    ],
     "mps:latitude":45.434465,
     "mps:longitude":12.129114,
     "mz:hierarchy_label":1,
@@ -37,9 +44,6 @@
     ],
     "name:cat_x_preferred":[
         "Mira"
-    ],
-    "name:ceb_x_preferred":[
-        "Venice"
     ],
     "name:che_x_preferred":[
         "\u041c\u0438\u0440\u0430"
@@ -230,7 +234,7 @@
         }
     ],
     "wof:id":101757957,
-    "wof:lastmodified":1690936105,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mira Taglio",
     "wof:parent_id":404470153,
     "wof:placetype":"locality",
